@@ -43,49 +43,16 @@ manuscripts:
     summary: "A model can become more accurate on its first attempt while losing the ability to find different correct solutions. GRT uses verifier labels to separate correct and incorrect answers in a fixed subspace of the model’s hidden states while preserving variation among correct reasoning paths."
     note: "The initial NeurIPS 2026 reviews gave the paper an average score of 4.67/6."
     pdf: /assets/papers/geometric-representation-training.pdf
-  - id: vla
-    short: VLA skill generalization
-    title: "Whether and How Is VLA Fine-tuning Generalizable to Out-of-Distribution Skills?"
-    authors: [Dongqi Zuo, Bowen Sun, Jinjia Guo, Xinyu Wang, Jing Du]
-    venue: Under review
-    summary: "We tested three vision-language-action models on LIBERO to see whether a robot could apply a familiar skill to an object it had only learned to handle one way. Coverage-Informed VLA Training uses objects demonstrated with multiple skills to improve performance on unseen object–skill combinations."
-    pdf: /assets/papers/vla-skill-generalization.pdf
-    pdf_label: Download VLA paper (PDF)
-  - id: reprsi
-    short: RepRSI
-    title: "RepRSI: Can Internal Learning Progress Guide Recursive Self-Improvement?"
-    authors: [Dongqi Zuo, Qian Feng, Guang Chen, Shangding Gu]
-    venue: Under review
-    summary: "RepRSI measures whether a model represents equivalent intermediate computations consistently across different contexts. It uses changes in that measure to select training examples and checkpoints for the next round of learning."
-    pdf: /assets/papers/reprsi.pdf
   - id: repscribe
     title: "RepScribe: Can Spatial Language Models Improve Themselves through Representation-Conditioned Supervision?"
     authors: [Dongqi Zuo, Xinyu Wang, Jinjia Guo, Bowen Sun, Jing Du]
     venue: Under review
     record: https://openreview.net/forum?id=4sVWQg4y55
     summary: "RepScribe uses failures on spatial tasks and errors in geometric predictions to generate training programs. A fixed executor checks the proposed spatial relations and turns valid programs into losses for the shared spatial encoder."
-  - id: provable-rag
-    short: ProvableRAG
-    title: "Logically Provable Reasoning for Multi-Hop Retrieval Augmented Generation"
-    authors: [Chuan Zhou, Dongqi Zuo, Jialin Yu, Chunyuan Zheng, Haoxuan Li, Zhouchen Lin]
-    venue: Under review
-    summary: "ProvableRAG checks whether a proposed set of facts would suffice to answer a question before searching for them. It then retrieves the evidence and checks whether the facts it actually found support the answer."
-    pdf: /assets/papers/provable-rag.pdf
-    links:
-      - label: Code
-        url: https://github.com/DongqiZuo00/ProvableRAG
-  - id: physical-action-primitives
-    title: "Beyond Verbs and Trajectories: Physical Action Primitives through Local Interaction Laws"
-    authors: [Jinjia Guo, Xinyu Wang, Bowen Sun, Dongqi Zuo, Jing Du]
-    venue: Under review
-    record: https://openreview.net/forum?id=PgAeI7U0Ix
-  - id: roborsi
-    title: "RoboRSI: Evolving a guidance Strategy for Robotic Self-Improvement"
-    authors: [Xinyu Wang, Jinjia Guo, Bowen Sun, Dongqi Zuo, Jing Du]
-    venue: Under review
-    record: https://openreview.net/forum?id=2vX7UBSqne
-  - id: flight-dynamics
-    title: "When Memory Updates Help Prediction but Hurt Control: A Flight Dynamics Study"
-    authors: [Bowen Sun, Jinjia Guo, Xinyu Wang, Dongqi Zuo, Jing Du]
-    venue: Under review
-    record: https://openreview.net/forum?id=APRTbT0Hxh
+  - id: branching-in-space
+    short: Branching in Space
+    title: "Branching in Space: Learning Active Perception in Cluttered Scenes"
+    authors: [Dongqi Zuo, Jinjia Guo, Xinyu Wang, Bowen Sun, Jing Du]
+    venue: RSS — Under review
+    summary: "We train a robot to decide where to look in a cluttered scene. By branching from the same simulated state, we distinguish failures to reach an informative viewpoint from failures to combine evidence across views, then adapt training to the limiting factor."
+    pdf: /assets/papers/branching-in-space.pdf
