@@ -3,7 +3,7 @@ published:
     short: Contractive Restoring Flows
     title: "Contractive Restoring Flows: Robust Reasoning Distillation via Orbital Stability"
     authors: [Dongqi Zuo, Yuanyuan Wang, Chuan Zhou, Mingming Gong, Haoxuan Li]
-    venue: NeurIPS 2026
+    venue: NeurIPS 2026 (CCF-A)
     summary: "How can a smaller model recover when its reasoning drifts away from its teacher’s? We train it to damp deviations perpendicular to the teacher’s trajectory while preserving progress along that trajectory."
     pdf: /assets/papers/contractive-restoring-flows.pdf
     links:
@@ -13,7 +13,7 @@ published:
     short: Perception Chains
     title: "Perception Chains: Stabilizing Multimodal Reasoning with Explicit Visual Intermediates"
     authors: [Dongqi Zuo, Weixing Guo, Xinyu Wang]
-    venue: ACM Multimedia 2026 · Oral
+    venue: ACM Multimedia 2026 (CCF-A) · Oral
     award: Best Paper Award in Multimedia Reasoning
     award_url: https://2026.acmmm.org/site/awards.html
     summary: "At each reasoning step, a vision-language model identifies an image region, reads an attribute, and records how it supports the answer. This makes it possible to trace a mistake back to the visual evidence and repair that step."
@@ -39,16 +39,17 @@ manuscripts:
     short: Geometric Representation Training
     title: "Geometric Representation Training: Verifier-Labeled Subspace Contrastive Learning"
     authors: [Dongqi Zuo, Haocheng Yang, Haoxuan Li, Defu Cao, Mengyue Yang, Yan Liu]
-    venue: JMLR — Under review
+    venue: JMLR (CCF-A) — Under review
     summary: "A model can become more accurate on its first attempt while losing the ability to find different correct solutions. GRT uses verifier labels to separate correct and incorrect answers in a fixed subspace of the model’s hidden states while preserving variation among correct reasoning paths."
     note: "The initial NeurIPS 2026 reviews gave the paper an average score of 4.67/6."
     pdf: /assets/papers/geometric-representation-training.pdf
-  - id: repscribe
-    title: "RepScribe: Can Spatial Language Models Improve Themselves through Representation-Conditioned Supervision?"
-    authors: [Dongqi Zuo, Xinyu Wang, Jinjia Guo, Bowen Sun, Jing Du]
+  - id: reprsi
+    short: RepRSI
+    title: "RepRSI: Can Internal Learning Progress Guide Recursive Self-Improvement?"
+    authors: [Dongqi Zuo, Qian Feng, Guang Chen, Shangding Gu]
     venue: Under review
-    record: https://openreview.net/forum?id=4sVWQg4y55
-    summary: "RepScribe uses failures on spatial tasks and errors in geometric predictions to generate training programs. A fixed executor checks the proposed spatial relations and turns valid programs into losses for the shared spatial encoder."
+    pdf: /assets/papers/reprsi.pdf
+    summary: "RepRSI measures how consistently a model represents equivalent intermediate computations across contexts. It uses changes in that measure to guide curriculum and checkpoint selection."
   - id: branching-in-space
     short: Branching in Space
     title: "Branching in Space: Learning Active Perception in Cluttered Scenes"
