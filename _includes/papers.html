@@ -16,12 +16,6 @@
         {% if paper.award %}<a class="award-note" href="{{ paper.award_url | escape }}"><em>{{ paper.award | escape }}</em></a>{% endif %}
       </div>
       {% if paper.summary %}<details class="paper-summary"><summary>Summary</summary><p>{{ paper.summary | escape }}</p></details>{% endif %}
-      {% if paper.figure %}
-      <a class="paper-figure" href="{{ paper.figure.href | default: paper.figure.image | relative_url | escape }}">
-        <img src="{{ paper.figure.image | relative_url | escape }}" width="{{ paper.figure.width }}" height="{{ paper.figure.height }}" alt="{{ paper.figure.alt | escape }}" loading="lazy">
-        {{ paper.figure.label | escape }}
-      </a>
-      {% endif %}
     </li>
     {% endfor %}
   </ol>
