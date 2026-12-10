@@ -6,6 +6,13 @@ published:
     venue: NeurIPS 2026 (CCF-A)
     summary: "How can a smaller model recover when its reasoning drifts away from its teacher’s? We train it to damp deviations perpendicular to the teacher’s trajectory while preserving progress along that trajectory."
     pdf: /assets/papers/contractive-restoring-flows.pdf
+    poster:
+      image: /assets/img/crf-neurips-2026-poster.webp
+      pdf: /assets/papers/crf-neurips-2026-poster.pdf
+      width: 1500
+      height: 965
+      alt: "Diagrams of teacher and student reasoning trajectories, the CRF training method, and benchmark results."
+      label: NeurIPS 2026 poster (PDF)
     links:
       - label: Code
         url: https://github.com/DongqiZuo00/Contractive-Restoring-Flows
