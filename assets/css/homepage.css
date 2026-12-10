@@ -1,4 +1,15 @@
 /* Small additions for the content in the Minimal Light layout. */
+:root {
+  color-scheme: only light;
+  --global-theme-color: #000;
+}
+
+html, body { background-color: #fff; color: #000; }
+h1, h2, h3, h4, h5, h6, strong, a, a:hover { color: inherit; }
+a { text-decoration: underline; text-underline-offset: .15em; }
+a:hover { text-decoration-thickness: 2px; }
+.social-icons a { color: inherit !important; text-decoration: none; }
+
 .skip-link { position: absolute; left: 1rem; top: -6rem; }
 .skip-link:focus { top: .5rem; }
 a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
@@ -7,10 +18,11 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
 .publications ol.bibliography li { min-height: 0; margin-bottom: 1.5rem; }
 .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem; margin-top: .3rem; }
 .links .btn, .paper-summary summary { font-size: .85rem; }
-.links .award-note { color: #a43b26; font-weight: 600; }
+.links .btn { text-decoration: none; }
+.links .btn:hover { text-decoration: underline; }
+.links .award-note { font-weight: 600; }
 .note { font-size: .9rem; }
 .paper-summary { margin-top: .3rem; }
 .paper-summary summary { width: fit-content; cursor: pointer; }
 .paper-summary p { margin: .25rem 0 0; }
 .background-list li { margin-bottom: .65rem; }
-@media (prefers-color-scheme: dark) { .links .award-note { color: #ffad97; } }

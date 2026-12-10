@@ -10,7 +10,7 @@ favicon: /assets/img/favicon.png
 favicon_dark: /assets/img/favicon-dark.png
 canonical: https://dongqizuo00.github.io/
 font: Serif
-auto_dark_mode: true
+auto_dark_mode: false
 enable_footnote: true
 exclude:
   - Gemfile
