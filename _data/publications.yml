@@ -6,9 +6,9 @@ published:
     venue: NeurIPS 2026 (CCF-A)
     summary: "How can a smaller model recover when its reasoning drifts away from its teacher’s? We train it to damp deviations perpendicular to the teacher’s trajectory while preserving progress along that trajectory."
     pdf: /assets/papers/contractive-restoring-flows.pdf
-    poster:
+    figure:
       image: /assets/img/crf-neurips-2026-poster.webp
-      pdf: /assets/papers/crf-neurips-2026-poster.pdf
+      href: /assets/papers/crf-neurips-2026-poster.pdf
       width: 1500
       height: 965
       alt: "Diagrams of teacher and student reasoning trajectories, the CRF training method, and benchmark results."
@@ -25,6 +25,12 @@ published:
     award_url: https://2026.acmmm.org/site/awards.html
     summary: "At each reasoning step, a vision-language model identifies an image region, reads an attribute, and records how it supports the answer. This makes it possible to trace a mistake back to the visual evidence and repair that step."
     pdf: /assets/papers/perception-chains.pdf
+    figure:
+      image: /assets/img/perception-chains-figure.webp
+      width: 1880
+      height: 590
+      alt: "A teacher supplies visual reasoning traces during training. At inference time, the model checks the image region and its attributes before answering."
+      label: "Figure 2. Training and inference in Perception Chains."
     links:
       - label: Project page
         url: https://dongqizuo00.github.io/Perception-Chains/
@@ -37,6 +43,12 @@ published:
     venue: ICLR 2025 Workshop on World Models
     summary: "RADI breaks a robot’s goal into smaller actions, imagines how each action would change the environment, and revises the plan when a step cannot be executed. We evaluated the approach on household tasks in VirtualHome."
     record: https://researchportal.hkust.edu.hk/en/publications/radi-llms-as-world-models-for-robotic-action-decomposition-and-im/
+    figure:
+      image: /assets/img/radi-figure.webp
+      width: 1111
+      height: 1109
+      alt: "Two VirtualHome kitchen scenes compare a failed plan with a successful one that opens the cabinet before putting a plate inside."
+      label: "Figure 4. Opening the cabinet fixes a failed action sequence in VirtualHome."
     links:
       - label: Workshop
         url: https://sites.google.com/view/worldmodel-iclr2025/accepted-papers
